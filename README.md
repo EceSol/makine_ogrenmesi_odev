@@ -31,6 +31,8 @@ jupyter notebook odev.ipynb
 
 Bütün rastgele işlemler `SEED = 42` ile sabitlendiği için defter her çalıştırmada aynı sonuçları verir.
 
+Model aramaları (çapraz doğrulama) zaman alır: defterin tamamı 12 çekirdekli bir bilgisayarda yaklaşık 3,5 dakikada çalışıyor; 2 çekirdekli ücretsiz Colab'da bunun birkaç katı sürebilir.
+
 ## Dosyalar
 
 | Dosya | İçerik |
