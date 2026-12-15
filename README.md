@@ -31,13 +31,15 @@ jupyter notebook odev.ipynb
 
 Bütün rastgele işlemler `SEED = 42` ile sabitlendiği için defter her çalıştırmada aynı sonuçları verir.
 
-Model aramaları (çapraz doğrulama) zaman alır: defterin tamamı 12 çekirdekli bir bilgisayarda yaklaşık 3,5 dakikada çalışıyor; 2 çekirdekli ücretsiz Colab'da bunun birkaç katı sürebilir.
+Defter, Colab'ın paket sürümleriyle (scikit-learn 1.6.1, pandas 2.2.3, numpy 2.4.6, matplotlib 3.10.0) baştan sona çalıştırılarak test edildi; depodaki çıktılar bu sürümlerle üretildi.
+
+Model aramaları (çapraz doğrulama) zaman alır: defterin tamamı 12 çekirdekli bir bilgisayarda yaklaşık 4,5 dakikada çalışıyor; 2 çekirdekli ücretsiz Colab'da bunun birkaç katı sürebilir.
 
 ## Dosyalar
 
 | Dosya | İçerik |
 |---|---|
-| `odev.ipynb` | Bütün adımlar: veri tanıma, temizleme, bölme, üç görev |
+| `odev.ipynb` | Bütün adımlar: bölme, veri tanıma, temizleme, üç görev, sızıntı denetimi |
 | `data/diamonds.csv` | Veri kümesi |
 | `requirements.txt` | Gerekli Python paketleri |
 | `BMM4111_Donem_Odevi (f26).pdf` | Ödev yönergesi |
